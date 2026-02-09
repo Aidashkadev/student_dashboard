@@ -1,0 +1,186 @@
+.profile-card {
+  background: white;
+  border-radius: 16px;
+  padding: 1.8rem 2rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(37, 99, 235, 0.1);
+  transition: all 0.25s ease;
+}
+
+.profile-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 36px rgba(37, 99, 235, 0.15);
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+  margin-bottom: 1.8rem;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.8rem;
+  color: white;
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.35);
+  flex-shrink: 0;
+  border: 3px solid white;
+}
+
+.profile-info {
+  flex: 1;
+}
+
+.profile-name {
+  margin: 0 0 0.4rem;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.profile-faculty {
+  margin: 0 0 0.3rem;
+  color: #64748b;
+  font-size: 1.05rem;
+}
+
+.profile-course {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+/* Блок GPA */
+.gpa-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(249, 115, 22, 0.05);
+  padding: 1.2rem 1.6rem;
+  border-radius: 12px;
+  border: 1px solid rgba(249, 115, 22, 0.15);
+}
+
+.gpa-label {
+  font-size: 1.1rem;
+  color: #475569;
+  font-weight: 500;
+}
+
+.gpa-value {
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: #f97316;
+  line-height: 1;
+  background: linear-gradient(90deg, #f97316, #fb923c);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Состояние загрузки */
+.profile-card.loading {
+  background: #f8fafc;
+  color: #94a3b8;
+  text-align: center;
+  padding: 3rem 1rem;
+  font-size: 1.1rem;
+  border-radius: 16px;
+  min-height: 220px;
+}
+
+/* Адаптив */
+@media (max-width: 768px) {
+  .profile-card {
+    padding: 1.5rem;
+  }
+
+  .profile-header {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+
+  .avatar {
+    margin: 0 auto;
+  }
+
+  .gpa-section {
+    flex-direction: column;
+    gap: 0.6rem;
+    text-align: center;
+  }
+
+  .gpa-value {
+    font-size: 2.4rem;
+  }
+}
+/* Прогресс-бар GPA */
+/* Прогресс-бар GPA */
+.gpa-display {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 0.8rem;
+}
+
+.gpa-value {
+  font-size: 2.8rem;
+  font-weight: 800;
+  min-width: 80px;
+  background: linear-gradient(90deg, #f97316, #fb923c);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-fill-color: transparent;
+  line-height: 1;
+}
+
+/* Прогресс-бар */
+.gpa-progress {
+  flex: 1;
+  height: 24px;
+  background: #e5e7eb;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: inset 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0%; /* начальное значение — будет переопределяться inline-style */
+  transition: width 0.8s ease-out, background 0.6s ease;
+  min-width: 10%; /* минимальная ширина, чтобы было видно */
+  background: linear-gradient(90deg, #f97316, #fb923c); /* fallback */
+}
+
+/* Hover-эффект на весь блок GPA */
+.gpa-section:hover .progress-bar {
+  transform: scale(1.03); /* более мягкий эффект */
+  box-shadow: 0 4px 12px rgba(249, 115, 22, 0.4);
+}
+
+/* Адаптив */
+@media (max-width: 768px) {
+  .gpa-display {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.6rem;
+  }
+  
+  .gpa-value {
+    font-size: 2.4rem;
+  }
+  
+  .gpa-progress {
+    height: 20px;
+  }
+}

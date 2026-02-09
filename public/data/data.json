@@ -1,0 +1,55 @@
+{
+  "student": {
+    "name": "Айдана Кольгельдиева",
+    "faculty": "Информационные технологии",
+    "course": 3,
+    "gpa": 3.96,
+    "photo": "https://lh3.googleusercontent.com/gg-dl/AOI_d_8kreF39uxqyHBbBNLhdyPt6SLFTZ8d3tEiZ94JgM3o2wLXSOp-sZ9Jp3wSGyyLle0KL5AfO5sX6KMfgixg3DYs-kK9MODzM923y2sQkEkG5s-T98JMj9nx-4oSWf5HPHS95JBvh-2TXK0m3SCBvw5j1BnG8-K6Wtd7TnVW-S5dKjUejQ=s1024-rj"
+  },
+  "news": [
+    {
+      "id": 1,
+      "title": "Новый семестр начался!",
+      "date": "05.02.2026",
+      "summary": "Братья надо выжить"
+    },
+    {
+      "id": 2,
+      "title": "Лабораторные работы",
+      "date": "04.02.2026",
+      "summary": "Дедлайн по Redux — 10 февраля"
+    }
+  ],
+  "subjects": [
+    {
+      "id": 1,
+      "name": "Мобильная разработка",
+      "teacher": "Болотбек уулу Нурсултан",
+      "grade": 92,
+      "letter": "A-",
+      "credits": 4,
+      "semester": "Осень 2025",
+      "description": "Kotlin, android studio."
+    },
+    {
+      "id": 2,
+      "name": "Языки программирования 2",
+      "teacher": "Нармухамедов Р.Т.",
+      "grade": 100,
+      "letter": "A",
+      "credits": 5,
+      "semester": "Осень 2025",
+      "description": "Основы JavaScript, работа с данными, веб-разработка."
+    },
+    {
+      "id": 3,
+      "name": "Базы данных",
+      "teacher": "Рослова И.Н.",
+      "grade": 100,
+      "letter": "A",
+      "credits": 4,
+      "semester": "Осень 2025",
+      "description": "SQL, PostgreSQL, проектирование БД."
+    }
+  ]
+}
